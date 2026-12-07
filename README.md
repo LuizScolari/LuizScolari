@@ -13,10 +13,10 @@ I am a Computer Science student at the Federal University of Santa Catarina (UFS
 ### Stats & Infos
 
 - #### Computer Science student at [UFSC](https://cco.ufsc.br/sobre-o-curso/)
-  **Interests:** Cryptography, Combinatorics, Combinatorial Designs, Algorithm, and Graph Theory.
-  **Study Focus:** Combinatorial problems, their applications, and algorithmic approaches.
-  **Stack:** Working with Java, and whatever comes next.
-  **Currently** Working on public key infrastructure (PKI), digital signatures and digital certificates.
+  **Interests:** Cryptography, Combinatorics, Combinatorial Designs, Algorithm, and Graph Theory.  
+  **Study Focus:** Combinatorial problems, their applications, and algorithmic approaches.  
+  **Stack:** Working with Java, and whatever comes next.  
+  **Currently:** Working on public key infrastructure (PKI), digital signatures and digital certificates.  
 
 <br>
 See my website to read about my experiences, projects, publications and presentations: https://luizscolari.github.io
